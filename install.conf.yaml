@@ -55,7 +55,8 @@
         description: Powerline fonts
 
 - shell:
-  - [cd ~/.dotbot-git/fonts && ./install.sh, "Install Powerline fonts"]
+  # A fresh macOS account has no ~/Library/Fonts, and install.sh only copies into it.
+  - [mkdir -p ~/Library/Fonts && cd ~/.dotbot-git/fonts && ./install.sh, "Install Powerline fonts"]
 
 # Install Zsh and Oh My Zsh
 - shell:

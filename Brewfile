@@ -12,6 +12,8 @@ brew 'gh'
 # secret scanning, for a pre-commit hook
 brew 'gitleaks'
 brew 'yq'
+# per-directory tool versions, activated in zsh/.zshrc.custom
+brew 'mise'
 brew 'nvm'
 
 ## Zsh
@@ -25,7 +27,7 @@ cask 'secretive'
 cask 'karabiner-elements'
 cask 'rectangle'
 cask 'warp'
-cask 'cursor'
+cask 'grok-build-app'
 cask 'slack'
 
 # Coding agents. Both are CLIs, and both read their skills and global
