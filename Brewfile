@@ -12,6 +12,8 @@ brew 'gh'
 # secret scanning, for a pre-commit hook
 brew 'gitleaks'
 brew 'yq'
+# The Codex setup script uses tomllib.
+brew 'python@3.13'
 # per-directory tool versions, activated in zsh/.zshrc.custom
 brew 'mise'
 brew 'nvm'

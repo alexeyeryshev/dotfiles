@@ -124,6 +124,11 @@
       glob: true
       create: true
 
+# Set Auto-review in the local Codex config.
+- shell:
+    - command: '"$(brew --prefix python@3.13)/bin/python3.13" agents/configure-codex.py'
+      description: Enable Codex Auto-review
+
 # Skills from anthropics/skills, a submodule under agents/vendor/. Listed one
 # at a time on purpose: the submodule carries 19, and each one linked here puts
 # its description in every session's skill listing and gives the model one more
